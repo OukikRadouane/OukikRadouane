@@ -5,7 +5,9 @@
 
 ###
 
+<!--
 <img align="right" height="150" src="https://media1.tenor.com/images/505ddb5e0b0e8c3e96b66e1469ef47c1/tenor.gif?itemid=4903969"  />
+-->
 
 ###
 
